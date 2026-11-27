@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="5b6fb34c-0c81-45d6-b96a-630fb8f74f5f" name="11@DESKTOP-LF14EJ7 2026-11-27 16:32:01" runUser="DESKTOP-LF14EJ7\11" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-27T16:32:01.5867766+05:00" queuing="2026-11-27T16:32:01.5867771+05:00" start="2026-11-27T16:31:58.9349048+05:00" finish="2026-11-27T16:32:02.3738179+05:00" />
+  <TestSettings name="default" id="39698660-a657-4f79-97b9-d8ed55aa6656">
+    <Deployment runDeploymentRoot="11_DESKTOP-LF14EJ7_2026-11-27_16_32_01" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="5b505161-35b0-430c-afc4-98b41fcd0f7a" testId="681b6393-93e9-7dfc-345e-7cae927549c9" testName="ChannelApp.Tests.IntegrationTests.IT01_PostStudentSuccessCreation" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0068089" startTime="2026-11-27T16:32:02.3153959+05:00" endTime="2026-11-27T16:32:02.3153961+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5b505161-35b0-430c-afc4-98b41fcd0f7a" />
+    <UnitTestResult executionId="d896eddc-57ff-4676-8341-4fd02187f8c5" testId="a030a8ac-a5a5-6832-ec72-aa0c8cec5e08" testName="ChannelApp.Tests.IntegrationTests.IT03_PostStudentConflictDuplicateEmail" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0639094" startTime="2026-11-27T16:32:02.3084605+05:00" endTime="2026-11-27T16:32:02.3084607+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d896eddc-57ff-4676-8341-4fd02187f8c5" />
+    <UnitTestResult executionId="6209dbe9-5c86-4bf8-b868-a9cd1bfbff46" testId="e7ece9ac-b6f8-83d3-86e5-b4a966694cf7" testName="ChannelApp.Tests.UnitTests.UT08_CreateStudentCommandHandlerSuccessExecution" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0057235" startTime="2026-11-27T16:32:01.6361439+05:00" endTime="2026-11-27T16:32:01.6361442+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6209dbe9-5c86-4bf8-b868-a9cd1bfbff46" />
+    <UnitTestResult executionId="dc826872-4fe3-464a-967d-d1bdc2fe4008" testId="d42413d0-02a5-2408-f011-92ca5a11c5fa" testName="ChannelApp.Tests.UnitTests.UT09_CreateStudentCommandHandlerDuplicateEmailDomainException" computerName="DESKTOP-LF14EJ7" duration="00:00:00.6250511" startTime="2026-11-27T16:32:01.6303972+05:00" endTime="2026-11-27T16:32:01.6303974+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dc826872-4fe3-464a-967d-d1bdc2fe4008" />
+    <UnitTestResult executionId="0070d593-31c7-4e18-bf49-958b32f11728" testId="4d13a904-3c53-354d-4a15-aa64285f749e" testName="ChannelApp.Tests.UnitTests.UT01_StudentDomainEntityCreationSuccess" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0075096" startTime="2026-11-27T16:32:00.7069429+05:00" endTime="2026-11-27T16:32:00.7069583+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0070d593-31c7-4e18-bf49-958b32f11728" />
+    <UnitTestResult executionId="2243cb98-1a37-4e6d-8845-e086a34dde20" testId="ec75431b-6eee-836c-437c-9746b9bbc644" testName="ChannelApp.Tests.UnitTests.UtcValueConverter_Test" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0004209" startTime="2026-11-27T16:32:01.6371580+05:00" endTime="2026-11-27T16:32:01.6371581+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2243cb98-1a37-4e6d-8845-e086a34dde20" />
+    <UnitTestResult executionId="444dc2cc-cfef-4e03-b51d-4a91a5abc17c" testId="f53fa4b0-4591-4c1e-629a-67394f464270" testName="ChannelApp.Tests.UnitTests.UT12_SqlitePragmaInterceptorConfigurationUnitTest" computerName="DESKTOP-LF14EJ7" duration="00:00:00.2985264" startTime="2026-11-27T16:32:01.0050907+05:00" endTime="2026-11-27T16:32:01.0050912+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="444dc2cc-cfef-4e03-b51d-4a91a5abc17c" />
+    <UnitTestResult executionId="60772453-bfc1-480d-b6d0-5bea276ea3a9" testId="750dfd5c-bb67-33eb-7a03-5cfedc7e9335" testName="ChannelApp.Tests.IntegrationTests.IT10_PublicAccessVerificationWithoutAuth" computerName="DESKTOP-LF14EJ7" duration="00:00:01.5453824" startTime="2026-11-27T16:32:02.2439040+05:00" endTime="2026-11-27T16:32:02.2439048+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="60772453-bfc1-480d-b6d0-5bea276ea3a9" />
+    <UnitTestResult executionId="f329ddeb-92f2-4fbd-a655-af24a3367930" testId="3971d50f-9193-34bd-6542-6dbd0143992f" testName="ChannelApp.Tests.UnitTests.UT02_CreateStudentCommandValidatorValidPayload" computerName="DESKTOP-LF14EJ7" duration="00:00:00.0004777" startTime="2026-11-27T16:32:01.6366419+05:00" endTime="2026-11-27T16:32:01.6366421+05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f329ddeb-92f2-4fbd-a655-af24a3367930" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ChannelApp.Tests.IntegrationTests.IT01_PostStudentSuccessCreation" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="681b6393-93e9-7dfc-345e-7cae927549c9">
+      <Execution id="5b505161-35b0-430c-afc4-98b41fcd0f7a" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.IntegrationTests" name="IT01_PostStudentSuccessCreation" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT12_SqlitePragmaInterceptorConfigurationUnitTest" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="f53fa4b0-4591-4c1e-629a-67394f464270">
+      <Execution id="444dc2cc-cfef-4e03-b51d-4a91a5abc17c" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT12_SqlitePragmaInterceptorConfigurationUnitTest" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UtcValueConverter_Test" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="ec75431b-6eee-836c-437c-9746b9bbc644">
+      <Execution id="2243cb98-1a37-4e6d-8845-e086a34dde20" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UtcValueConverter_Test" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT09_CreateStudentCommandHandlerDuplicateEmailDomainException" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="d42413d0-02a5-2408-f011-92ca5a11c5fa">
+      <Execution id="dc826872-4fe3-464a-967d-d1bdc2fe4008" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT09_CreateStudentCommandHandlerDuplicateEmailDomainException" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.IntegrationTests.IT10_PublicAccessVerificationWithoutAuth" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="750dfd5c-bb67-33eb-7a03-5cfedc7e9335">
+      <Execution id="60772453-bfc1-480d-b6d0-5bea276ea3a9" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.IntegrationTests" name="IT10_PublicAccessVerificationWithoutAuth" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT01_StudentDomainEntityCreationSuccess" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="4d13a904-3c53-354d-4a15-aa64285f749e">
+      <Execution id="0070d593-31c7-4e18-bf49-958b32f11728" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT01_StudentDomainEntityCreationSuccess" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT02_CreateStudentCommandValidatorValidPayload" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="3971d50f-9193-34bd-6542-6dbd0143992f">
+      <Execution id="f329ddeb-92f2-4fbd-a655-af24a3367930" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT02_CreateStudentCommandValidatorValidPayload" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.UnitTests.UT08_CreateStudentCommandHandlerSuccessExecution" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="e7ece9ac-b6f8-83d3-86e5-b4a966694cf7">
+      <Execution id="6209dbe9-5c86-4bf8-b868-a9cd1bfbff46" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.UnitTests" name="UT08_CreateStudentCommandHandlerSuccessExecution" />
+    </UnitTest>
+    <UnitTest name="ChannelApp.Tests.IntegrationTests.IT03_PostStudentConflictDuplicateEmail" storage="d:\ai-software-engineer-agent-fixes-branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.tests\bin\debug\net8.0\channel-app.tests.dll" id="a030a8ac-a5a5-6832-ec72-aa0c8cec5e08">
+      <Execution id="d896eddc-57ff-4676-8341-4fd02187f8c5" />
+      <TestMethod codeBase="D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\channel-app.Tests\bin\Debug\net8.0\channel-app.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="ChannelApp.Tests.IntegrationTests" name="IT03_PostStudentConflictDuplicateEmail" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="681b6393-93e9-7dfc-345e-7cae927549c9" executionId="5b505161-35b0-430c-afc4-98b41fcd0f7a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a030a8ac-a5a5-6832-ec72-aa0c8cec5e08" executionId="d896eddc-57ff-4676-8341-4fd02187f8c5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e7ece9ac-b6f8-83d3-86e5-b4a966694cf7" executionId="6209dbe9-5c86-4bf8-b868-a9cd1bfbff46" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d42413d0-02a5-2408-f011-92ca5a11c5fa" executionId="dc826872-4fe3-464a-967d-d1bdc2fe4008" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4d13a904-3c53-354d-4a15-aa64285f749e" executionId="0070d593-31c7-4e18-bf49-958b32f11728" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ec75431b-6eee-836c-437c-9746b9bbc644" executionId="2243cb98-1a37-4e6d-8845-e086a34dde20" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f53fa4b0-4591-4c1e-629a-67394f464270" executionId="444dc2cc-cfef-4e03-b51d-4a91a5abc17c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="750dfd5c-bb67-33eb-7a03-5cfedc7e9335" executionId="60772453-bfc1-480d-b6d0-5bea276ea3a9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3971d50f-9193-34bd-6542-6dbd0143992f" executionId="f329ddeb-92f2-4fbd-a655-af24a3367930" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="9" executed="9" passed="9" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.5+28b46ff510 (64-bit .NET 8.0.34)&#xD;
+[xUnit.net 00:00:00.49]   Discovering: channel-app.Tests&#xD;
+[xUnit.net 00:00:00.51]   Discovered:  channel-app.Tests&#xD;
+[xUnit.net 00:00:00.52]   Starting:    channel-app.Tests&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      PRAGMA journal_mode = 'wal';&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE "Students" (&#xD;
+          "Id" TEXT NOT NULL CONSTRAINT "PK_Students" PRIMARY KEY,&#xD;
+          "Name" TEXT NOT NULL,&#xD;
+          "Email" TEXT NOT NULL,&#xD;
+          "EnrolledAt" TEXT NOT NULL&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_Students_Email" ON "Students" ("Email");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Students" AS "s")&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 25), @p2='?' (DbType = DateTime), @p3='?' (Size = 13)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Students" ("Id", "Email", "EnrolledAt", "Name")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 26), @p2='?' (DbType = DateTime), @p3='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Students" ("Id", "Email", "EnrolledAt", "Name")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 25), @p2='?' (DbType = DateTime), @p3='?' (Size = 14)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Students" ("Id", "Email", "EnrolledAt", "Name")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@__ToLower_0='?' (Size = 63)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "s"."Id", "s"."Email", "s"."EnrolledAt", "s"."Name"&#xD;
+      FROM "Students" AS "s"&#xD;
+      WHERE lower("s"."Email") = @__ToLower_0&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 63), @p2='?' (DbType = DateTime), @p3='?' (Size = 14)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Students" ("Id", "Email", "EnrolledAt", "Name")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__ToLower_0='?' (Size = 58)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "s"."Id", "s"."Email", "s"."EnrolledAt", "s"."Name"&#xD;
+      FROM "Students" AS "s"&#xD;
+      WHERE lower("s"."Email") = @__ToLower_0&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 58), @p2='?' (DbType = DateTime), @p3='?' (Size = 11)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Students" ("Id", "Email", "EnrolledAt", "Name")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__ToLower_0='?' (Size = 58)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "s"."Id", "s"."Email", "s"."EnrolledAt", "s"."Name"&#xD;
+      FROM "Students" AS "s"&#xD;
+      WHERE lower("s"."Email") = @__ToLower_0&#xD;
+      LIMIT 1&#xD;
+fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]&#xD;
+      An unhandled exception has occurred while executing the request.&#xD;
+      ChannelApp.Services.DuplicateEmailException: A student with email 'duplicate.8f317980-7cf1-4645-bf3c-5bd5ec37f682@example.com' already exists.&#xD;
+         at ChannelApp.Services.StudentService.CreateStudentAsync(CreateStudentRequestDto request, CancellationToken cancellationToken) in D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\Services\StudentService.cs:line 31&#xD;
+         at ChannelApp.Controllers.StudentsController.CreateAsync(CreateStudentRequestDto request, CancellationToken cancellationToken) in D:\AI-Software-Engineer-Agent-Fixes-Branch\workspace\902d833e-a9ff-4bbc-8be8-90d019804368\channel-app\Controllers\StudentsController.cs:line 36&#xD;
+         at lambda_method196(Closure, Object)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeActionMethodAsync&gt;g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.&lt;InvokeNextActionFilterAsync&gt;g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)&#xD;
+         at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@__ToLower_0='?' (Size = 62)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "s"."Id", "s"."Email", "s"."EnrolledAt", "s"."Name"&#xD;
+      FROM "Students" AS "s"&#xD;
+      WHERE lower("s"."Email") = @__ToLower_0&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 62), @p2='?' (DbType = DateTime), @p3='?' (Size = 13)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Students" ("Id", "Email", "EnrolledAt", "Name")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+[xUnit.net 00:00:02.17]   Finished:    channel-app.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
